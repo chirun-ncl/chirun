@@ -1,11 +1,11 @@
-<dialog id="display-options">
+<dialog id="display-options" closedby="any">
     <form>
         <div class="buttons">
             <button type="button" id="reset-display-options">{% trans %}Reset to defaults{% endtrans %}</button>
 
             <a href="{{ACCESSIBILITY_STATEMENT_URL}}">{% trans %}Accessibility statement{% endtrans %}</a>
 
-            <button autofocus type="button" aria-controls="display-options">
+            <button autofocus type="button" aria-controls="display-options" commandfor="display-options" command="close">
                 {% trans %}Close{% endtrans %}
             </button>
         </div>

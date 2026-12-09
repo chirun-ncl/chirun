@@ -206,20 +206,6 @@ class Customiser {
 
         this.add_setting('custom-css', 'css', '');
 
-        const display_options_dialog = document.getElementById('display-options');
-        const toggle_buttons = document.querySelectorAll('button[aria-controls="display-options"]');
-        for(let button of toggle_buttons) {
-            button.addEventListener('click', () => {
-                display_options_dialog.showModal();
-            });
-        }
-        const close_buttons = display_options_dialog.querySelectorAll('button[aria-controls="display-options"]')
-        for(let button of close_buttons) {
-            button.addEventListener('click', () => {
-                display_options_dialog.close();
-            });
-        }
-
         this.load_settings();
 
         document.getElementById('reset-display-options').addEventListener('click', () => this.reset());
