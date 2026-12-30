@@ -114,6 +114,7 @@ from .latex_environments import *
 from .maths import *
 from .missing_source import *
 from .notebook import *
+from .oembed import OEmbedCacheTest
 from .pdf import *
 from .pdf2svg import *
 from .picture import *
