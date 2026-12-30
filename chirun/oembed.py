@@ -21,5 +21,8 @@ def get_oembed_html(url):
 
 
 def save_cache(cache_filename=default_cache_filename):
+    if not oembed_cache:
+        return
+
     with open(str(cache_filename), 'w') as f:
         json.dump(oembed_cache, f)
